@@ -1,0 +1,202 @@
+/*Using universal css styling for tt_touurs website*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+a{
+    text-decoration: none;
+}
+
+/* 
+    Applying css styling on the hearder_mn_Head:
+    1. nav_nav_Div
+*/
+#mn_Head{
+    background-color: aquamarine;
+}
+
+/*
+    styling the nav_nav_Div it contains:
+    a. h2-tag_logo
+    b. ul-tag_nav_LInks
+    c. button_btns
+*/
+#nav_Div{
+    width: 90%;
+    margin: auto;
+    min-height: 9vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*styling the h2-tag_logo*/
+.logo{
+    font-size: 2rem;
+    flex: 1 1 16rem;
+    span{
+        color: orangered;
+    }
+}
+
+/*styling the ul-tag_navlinks*/
+.nav_Links{
+    flex: 1 1 16rem;
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    li a{
+        color: black;
+        font-size: 1.5rem;
+        span{
+            color: orangered;
+        }
+    }
+}
+
+/*styling the button*/
+    button{
+    font-size: 1.5rem;
+    background-color: orangered;
+    color: aquamarine;
+    border: none;
+    padding: 0.3rem;
+    border-radius: 1rem;
+    }
+
+/*
+    Applying css styling on the main section_mnSect:
+    1. section1_mn_Sect1
+    2. section2_mn_Sect2
+*/
+#mn_Sect{
+    background-color: ivory;
+    min-height: 100
+}
+
+/*
+    styling section1_mnSect1. It contains:
+    a. mn_Sect1d1
+    b. mn_Sect1d2
+*/
+#mn_Sect1{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 60vh;
+    gap: 3rem;
+    padding-top: 3rem;
+}
+/*styling mn_Sect1d1*/
+.mn_Sect1d1{
+    flex: 1 1 16rem;
+    text-align: center;
+    line-height: 2rem;
+    h2{
+        font-size: 4rem;
+        span{
+            color: orangered;
+        }
+    }
+    p{
+        padding-top: 2rem;
+        span{
+            color: orangered;
+        }
+    }
+}
+
+/*styling mn_Sect1d2*/
+.mn_Sect1d2{
+    flex: 1 1 16rem;
+    img{
+        border-radius: 1rem;
+        box-shadow: 0.2rem 0.2rem 0.2rem rgba(250, 0, 0, 0.6);
+    }
+}
+
+/*
+    styling section2_mnSect2. It contains:
+    a. h2-tag
+    b. mn_Sect2d1
+*/
+
+#mn_Sect2{
+    width: 90%;
+    margin: auto;
+    min-height: 60vh;
+    h2{
+        font-size: 4rem;
+        text-align: center;
+        padding-top: 3rem;
+    }
+}
+.mn_Sect2d1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 3rem;
+    gap: 3rem;
+}
+.mn_Sect2d11{
+    flex: 1 1 16rem;
+    background-color: aquamarine;
+    border: 2px groove black;
+    line-height: 3rem;
+    text-align: center;
+    border-radius: 2rem;
+
+
+}
+.mn_Sect2d12{
+    background-color: orangered;
+    color: aquamarine;
+    flex: 1 1 16rem;
+    line-height: 3rem;
+    text-align: center;
+    border-radius: 2rem;
+}
+.mn_Sect2d13{
+    background-color: aquamarine;
+    flex: 1 1 16rem;
+    line-height: 3rem;
+    text-align: center;
+    border-radius: 2rem;
+}
+
+/*
+    Applying css styling properties to the footer section_fT and its sub-sections:
+    1. fTlinks
+*/
+#fT{
+    background-color: aquamarine;
+    font-size: 1.5rem;
+}
+
+/*styling the sub-section_fTlinks of the footer section_fT*/
+.fTLinks{
+    min-height: 9vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: auto;
+    width: 90%;
+    align-items: center;
+    list-style: none;
+    transition: all 1s ease;
+    a{
+        color: black;
+    }
+    a:hover{
+        cursor: cell;
+        color: orangered;
+    }
+
+
